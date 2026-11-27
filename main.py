@@ -1,4 +1,7 @@
-"""The Funniest Sick-Day Excuse: writes one line to /output/entry.txt."""
+"""The Funniest Sick-Day Excuse (make.fun): writes one line to /output/entry.txt.
+
+The line stays under the 200-character gate and is written as plain UTF-8.
+"""
 import os
 
 LINE = "Calling in sick: I got food poisoning from the office potluck, so technically this is a work injury."
